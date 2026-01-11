@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.npm
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build directories
+dist/
+build/
+
+# Flutter/Dart specific (already handled by mindbuddy/.gitignore)
+# These are at root level for any additional Flutter artifacts
+*.dart_tool/
+.packages
+.pub/
+
+# Backend specific
+backend/node_modules/
+
+# Misc
+*.tmp
+*.temp

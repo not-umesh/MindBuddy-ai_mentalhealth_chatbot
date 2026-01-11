@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "691216536971",
+    "project_id": "mindbuddy-fe30d",
+    "storage_bucket": "mindbuddy-fe30d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691216536971:android:05cf1eb1184eca1b3b0b8e",
+        "android_client_info": {
+          "package_name": "com.example.mindbuddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691216536971-473tp7rhvvj1lmcf17tbbt2k45m97d6l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg0YBLUUI3Z7GizVTwBU3W832sKm08uMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691216536971-473tp7rhvvj1lmcf17tbbt2k45m97d6l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
